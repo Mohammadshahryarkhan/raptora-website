@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#FF1E2D">
+
+<title>Raptora Classes | Learn. Grow. Succeed.</title>
+
+<meta name="description" content="Explore Raptora tuition, live classes, coaching, mentorship and test series for students. Admissions open.">
+
+<style>
+/* ================================
+   RAPTORA DESIGN SYSTEM
+================================ */
+
+:root {
+    --red: #FF1E2D;
+    --dark-red: #B30018;
+    --black: #090909;
+    --dark: #151515;
+    --white: #FFFFFF;
+    --light: #F7F7F8;
+    --grey: #737373;
+    --border: #EAEAEA;
+    --radius: 18px;
+    --shadow: 0 12px 35px rgba(0,0,0,0.07);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    color: var(--black);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: min(1160px, 92%);
+    margin: auto;
+}
+
+/* ================================
+   NAVIGATION
+================================ */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 145px;
+    max-height: 55px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--red);
+}
+
+.nav-cta {
+    background: var(--red);
+    color: white !important;
+    padding: 11px 21px;
+    border-radius: 9px;
+}
+
+.menu-btn {
+    display: none;
+    border: 0;
+    background: none;
+    font-size: 27px;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.hero {
+    padding: 85px 0 75px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255,30,45,0.13), transparent 30%),
+        linear-gradient(135deg, #fff 55%, #fff4f4);
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff0f1;
+    color: var(--dark-red);
+    border: 1px solid #ffd5d8;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.eyebrow span {
+    width: 8px;
+    height: 8px;
+    background: var(--red);
+    border-radius: 50%;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5.2vw, 65px);
+    line-height: 1.08;
+    letter-spacing: -2.5px;
+    margin: 23px 0;
+    max-width: 680px;
+}
+
+.hero h1 span {
+    color: var(--red);
+}
+
+.hero-description {
+    color: #626262;
+    font-size: 17px;
+    max-width: 570px;
+    margin-bottom: 30px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 23px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 750;
+    border: 1px solid transparent;
+    transition: 0.25s;
+}
+
+.btn-primary {
+    background: var(--red);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--dark-red);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border-color: #dedede;
+    background: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--red);
+    color: var(--red);
+}
+
+.hero-note {
+    margin-top: 24px;
+    color: #777;
+    font-size: 13px;
+}
+
+.hero-visual {
+    position: relative;
+    background: var(--black);
+    border-radius: 28px;
+    min-height: 350px;
+    padding: 35px;
+    color: white;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(179,0,24,0.18);
+}
+
+.hero-visual::before {
+    content: "";
+    position: absolute;
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    background: var(--red);
+    right: -90px;
+    top: -90px;
+    opacity: 0.85;
+}
+
+.hero-visual::after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 50%;
+    right: 20px;
+    bottom: -110px;
+}
+
+.visual-content {
+    position: relative;
+    z-index: 2;
+}
+
+.visual-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-visual h2 {
+    font-size: 35px;
+    line-height: 1.2;
+    margin: 28px 0 12px;
+    max-width: 300px;
+}
+
+.hero-visual p {
+    color: #d0d0d0;
+    font-size: 14px;
+    max-width: 280px;
+}
+
+.visual-bottom {
+    margin-top: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.visual-bottom strong {
+    font-size: 13px;
+}
+
+.visual-icon {
+    width: 55px;
+    height: 55px;
+    background: var(--red);
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+}
+
+/* ================================
+   TRUST STRIP
+================================ */
+
+.trust-strip {
+    background: var(--black);
+    color: white;
+    padding: 22px 0;
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.trust-item {
+    border-right: 1px solid #333;
+}
+
+.trust-item:last-child {
+    border: none;
+}
+
+.trust-item strong {
+    display: block;
+    font-size: 15px;
+}
+
+.trust-item span {
+    color: #aaa;
+    font-size: 12px;
+}
+
+/* ================================
+   COMMON SECTION STYLES
+================================ */
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 690px;
+    margin: 0 auto 45px;
+}
+
+.section-label {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 850;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+}
+
+.section-heading h2 {
+    font-size: clamp(29px, 4vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--grey);
+    font-size: 15px;
+}
+
+/* ================================
+   COURSE FILTER
+================================ */
+
+.course-section {
+    background: var(--light);
+}
+
+.filter-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    color: white;
+    background: var(--red);
+    border-color: var(--red);
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 23px;
+}
+
+.course-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: 0.25s;
+    position: relative;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+    border-color: #ffc3c8;
+}
+
+.course-card.featured {
+    border: 2px solid var(--red);
+}
+
+.popular-label {
+    position: absolute;
+    top: -13px;
+    right: 22px;
+    background: var(--red);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 6px 13px;
+    border-radius: 20px;
+    letter-spacing: 0.6px;
+}
+
+.course-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.course-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    background: #fff0f1;
+    color: var(--red);
+    border-radius: 14px;
+    font-size: 24px;
+}
+
+.course-type {
+    background: #f3f3f3;
+    color: #555;
+    padding: 6px 10px;
+    font-size: 10px;
+    font-weight: 800;
+    border-radius: 20px;
+}
+
+.course-card h3 {
+    font-size: 22px;
+    margin: 19px 0 7px;
+}
+
+.course-card > p {
+    color: var(--grey);
+    font-size: 13px;
+    min-height: 42px;
+}
+
+.course-price {
+    margin: 22px 0;
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+}
+
+.course-price strong {
+    font-size: 34px;
+    letter-spacing: -1px;
+}
+
+.course-price span {
+    font-size: 12px;
+    color: var(--grey);
+}
+
+.course-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 20px 0;
+}
+
+.course-features {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.course-features li {
+    font-size: 13px;
+    color: #454545;
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.check {
+    color: #16a36a;
+    font-weight: 900;
+}
+
+.course-card .btn {
+    width: 100%;
+}
+
+/* ================================
+   SUBJECTS
+================================ */
+
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.subject-card {
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 19px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.2s;
+}
+
+.subject-card:hover {
+    border-color: var(--red);
+    background: #fff8f8;
+}
+
+.subject-symbol {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: #fff0f1;
+    color: var(--red);
+    font-weight: 850;
+}
+
+.subject-card strong {
+    font-size: 13px;
+}
+
+/* ================================
+   LEARNING FEATURES
+================================ */
+
+.features-section {
+    background: var(--black);
+    color: white;
+}
+
+.features-section .section-heading p {
+    color: #aaa;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.feature-card {
+    padding: 27px;
+    border: 1px solid #303030;
+    border-radius: 16px;
+    background: #151515;
+    transition: 0.25s;
+}
+
+.feature-card:hover {
+    border-color: var(--red);
+    transform: translateY(-4px);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: rgba(255,30,45,0.15);
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.feature-card p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* ================================
+   HOW IT WORKS
+================================ */
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.step {
+    text-align: center;
+    padding: 20px;
+}
+
+.step-number {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--red);
+    color: white;
+    font-weight: 850;
+    margin: 0 auto 17px;
+}
+
+.step h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.step p {
+    color: var(--grey);
+    font-size: 13px;
+}
+
+/* ================================
+   CTA BANNER
+================================ */
+
+.admission-banner {
+    background: linear-gradient(120deg, var(--dark-red), var(--red));
+    border-radius: 22px;
+    padding: 48px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.admission-banner h2 {
+    font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.admission-banner p {
+    color: #ffe4e6;
+    font-size: 14px;
+}
+
+.admission-banner .btn {
+    background: white;
+    color: var(--dark-red);
+    flex-shrink: 0;
+}
+
+.admission-banner .btn:hover {
+    background: #f4f4f4;
+    transform: translateY(-2px);
+}
+
+/* ================================
+   FAQ
+================================ */
+
+.faq-section {
+    background: var(--light);
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    gap: 12px;
+}
+
+.faq-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    background: white;
+    border: 0;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    color: var(--grey);
+    font-size: 13px;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+.faq-item.open .faq-plus {
+    color: var(--red);
+}
+
+/* ================================
+   FOOTER
+================================ */
+
+.footer {
+    background: #080808;
+    color: white;
+    padding: 60px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 40px;
+}
+
+.footer-logo img {
+    width: 145px;
+    max-height: 55px;
+    object-fit: contain;
+    background: white;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.footer-about p {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 18px;
+    max-width: 310px;
+}
+
+.footer h3 {
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+.footer-links {
+    display: grid;
+    gap: 11px;
+}
+
+.footer-links a,
+.footer-links span {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #292929;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: #888;
+    font-size: 12px;
+}
+
+/* ================================
+   FLOATING WHATSAPP
+================================ */
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 999;
+    width: 57px;
+    height: 57px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #25D366;
+    color: white;
+    font-size: 27px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: 0.2s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.08);
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media(max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 25px;
+    }
+
+    .subjects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 700px) {
+    .nav-inner {
+        height: 66px;
+    }
+
+    .logo img {
+        width: 125px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 66px;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        background: white;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 17px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 5px 0;
+    }
+
+    .nav-cta {
+        text-align: center;
+    }
+
+    .hero {
+        padding: 60px 0 50px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .hero-visual {
+        min-height: 300px;
+    }
+
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 18px;
+    }
+
+    .trust-item:nth-child(2) {
+        border: none;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admission-banner {
+        padding: 32px 24px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+}
+
+@media(max-width: 430px) {
+    .subjects-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .subject-card {
+        padding: 12px 9px;
+        gap: 8px;
+    }
+
+    .subject-card strong {
+        font-size: 11px;
+    }
+
+    .subject-symbol {
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+        font-size: 12px;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .step {
+        padding: 12px 5px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-about {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <div class="container nav-inner">
+
+        <a href="index.html" class="logo">
+            <img src="../frontend/register.png" alt="Raptora Logo">
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#features">Why Raptora</a>
+            <a href="#faq">FAQs</a>
+            <a href="#contact" class="nav-cta">Enquire Now</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container hero-grid">
+
+        <div>
+
+            <div class="eyebrow">
+                <span></span>
+                Admissions Open
+            </div>
+
+            <h1>
+                Your Learning Journey.
+                <span>Our Commitment.</span>
+            </h1>
+
+            <p class="hero-description">
+                Build strong concepts, learn from experienced faculties,
+                practise regularly and move towards your academic goals
+                with the Raptora learning ecosystem.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#courses" class="btn btn-primary">
+                    Explore Courses →
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Talk to Our Team
+                </a>
+            </div>
+
+            <p class="hero-note">
+                Tuition • Live Classes • Coaching • Mentorship • Test Series
+            </p>
+
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-content">
+
+                <span class="visual-tag">THE RAPTORA LEARNING ECOSYSTEM</span>
+
+                <h2>Learn Better. Prepare Smarter.</h2>
+
+                <p>
+                    A structured learning experience designed to support
+                    students at every step of their academic journey.
+                </p>
+
+                <div class="visual-bottom">
+                    <strong>Find your way to success.</strong>
+                    <div class="visual-icon">✦</div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- TRUST STRIP -->
+<section class="trust-strip">
+    <div class="container trust-grid">
+
+        <div class="trust-item">
+            <strong>Classes 6–12</strong>
+            <span>School Tuition</span>
+        </div>
+
+        <div class="trust-item">
+            <strong>One-to-One</strong>
+            <span>Personalised Teaching</span>
+        </div>
+
+        <div class="trust-item">
+            <strong>Live Learning</strong>
+            <span>Teacher-Led Classes</span>
+        </div>
+
+        <div class="trust-item">
+            <strong>Regular Tests</strong>
+            <span>Practice & Preparation</span>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- COURSES -->
+<section class="section course-section" id="courses">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">Explore Raptora</span>
+            <h2>Choose the Right Learning Plan</h2>
+            <p>
+                Explore learning options based on your class, subjects
+                and academic requirements.
+            </p>
+        </div>
+
+        <div class="filter-row">
+            <button class="filter-btn active" data-filter="all">All Plans</button>
+            <button class="filter-btn" data-filter="tuition">Tuition</button>
+          
+            <button class="filter-btn" data-filter="coaching">Coaching</button>
+        </div>
+
+
+        <div class="course-grid">
+
+            <!-- ONE TO ONE TUITION -->
+            <article class="course-card" data-category="tuition">
+
+                <div class="course-top">
+                    <div class="course-icon">📘</div>
+                    <span class="course-type">PERSONALISED LEARNING</span>
+                </div>
+
+                <h3>One-to-One Tuition</h3>
+
+                <p>
+                    Individual attention and personalised teaching
+                    for students from Classes 6 to 12.
+                </p>
+
+                <div class="course-price">
+                    <strong>₹800</strong>
+                    <span>/ month / subject</span>
+                </div>
+
+                <hr class="course-divider">
+
+                <ul class="course-features">
+                    <li><span class="check">✓</span> Classes 6 to 12</li>
+                    <li><span class="check">✓</span> One-to-one teaching</li>
+                    <li><span class="check">✓</span> Subject-wise selection</li>
+                    <li><span class="check">✓</span> Chapter-wise and hour-wise options</li>
+                    <li><span class="check">✓</span> Combo packages available</li>
+                    <li><span class="check">✓</span> Mentorship included at the same price</li>
+                </ul>
+
+                <a href="#" class="btn btn-primary enquiry-btn"
+                   data-plan="One-to-One Tuition – ₹800 per month per subject">
+                    Enquire Now →
+                </a>
+
+            </article>
+
+
+            <!-- COMPLETE LIVE CLASSES -->
+           <article class="course-card" data-category="tuition">
+                <span class="popular-label">COMPLETE PACKAGE</span>
+
+                <div class="course-top">
+                    <div class="course-icon">🎓</div>
+                    <span class="course-type">CLASSES 6–10</span>
+                </div>
+
+                <h3>Complete Live Classes</h3>
+
+                <p>
+                    A complete subject package for students who want
+                    structured learning across school subjects.
+                </p>
+
+                <div class="course-price">
+                    <strong>₹6,000</strong>
+                    <span>package fee</span>
+                </div>
+
+                <hr class="course-divider">
+
+                <ul class="course-features">
+                    <li><span class="check">✓</span> English</li>
+                    <li><span class="check">✓</span> Physics, Chemistry & Maths</li>
+                    <li><span class="check">✓</span> Biology</li>
+                    <li><span class="check">✓</span> History & Civics</li>
+                    <li><span class="check">✓</span> Geography</li>
+                    <li><span class="check">✓</span> Teacher-led live classes</li>
+                </ul>
+
+                <a href="#" class="btn btn-primary enquiry-btn"
+                   data-plan="Complete Live Classes – Classes 6–10 – ₹6,000">
+                    Enquire Now →
+                </a>
+
+            </article>
+
+
+            <!-- INDIVIDUAL LIVE SUBJECT -->
+     <article class="course-card" data-category="tuition">
+
+                <div class="course-top">
+                    <div class="course-icon">🧑‍🏫</div>
+                    <span class="course-type">SUBJECT-WISE</span>
+                </div>
+
+                <h3>Individual Live Subject</h3>
+
+                <p>
+                    Choose an individual subject and get access to
+                    its live class offering.
+                </p>
+
+                <div class="course-price">
+                    <strong>₹300</strong>
+                    <span>per selected subject</span>
+                </div>
+
+                <hr class="course-divider">
+
+                <ul class="course-features">
+                    <li><span class="check">✓</span> Select an individual subject</li>
+                    <li><span class="check">✓</span> Teacher-led live sessions</li>
+                    <li><span class="check">✓</span> Focused subject learning</li>
+                    <li><span class="check">✓</span> Suitable for targeted preparation</li>
+                </ul>
+
+                <a href="#" class="btn btn-primary enquiry-btn"
+                   data-plan="Individual Live Subject – ₹300">
+                    Enquire Now →
+                </a>
+
+            </article>
+
+
+            <!-- COACHING -->
+            <article class="course-card" data-category="coaching">
+
+                <div class="course-top">
+                    <div class="course-icon">🚀</div>
+                    <span class="course-type">TARGET PREPARATION</span>
+                </div>
+
+                <h3>Coaching Programme</h3>
+
+                <p>
+                    Structured coaching support to help students
+                    prepare with a focused academic approach.
+                </p>
+
+                <div class="course-price">
+                    <strong>₹5,000</strong>
+                    <span>package fee</span>
+                </div>
+
+                <hr class="course-divider">
+
+                <ul class="course-features">
+                    <li><span class="check">✓</span> Live coaching classes</li>
+                    <li><span class="check">✓</span> Target batches</li>
+                    <li><span class="check">✓</span> Test series</li>
+                    <li><span class="check">✓</span> Regular practice and preparation</li>
+                    <li><span class="check">✓</span> Academic guidance</li>
+                </ul>
+
+                <a href="#" class="btn btn-primary enquiry-btn"
+                   data-plan="Coaching Programme – ₹5,000">
+                    Enquire Now →
+                </a>
+
+            </article>
+
+        </div>
+
+        <p style="text-align:center;color:#777;font-size:12px;margin-top:25px;">
+            Please contact our team to confirm package duration, class schedule
+            and availability before enrolment.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- SUBJECTS -->
+<section class="section" id="subjects">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">Academic Coverage</span>
+            <h2>Learn Across Important Subjects</h2>
+            <p>
+                Explore subject options available through Raptora's
+                tuition and live learning programmes.
+            </p>
+        </div>
+
+        <div class="subjects-grid">
+
+            <div class="subject-card">
+                <div class="subject-symbol">EN</div>
+                <strong>English</strong>
+            </div>
+
+            <div class="subject-card">
+                <div class="subject-symbol">PH</div>
+                <strong>Physics</strong>
+            </div>
+
+            <div class="subject-card">
+                <div class="subject-symbol">CH</div>
+                <strong>Chemistry</strong>
+            </div>
+
+            <div class="subject-card">
+                <div class="subject-symbol">MA</div>
+                <strong>Mathematics</strong>
+            </div>
+
+            <div class="subject-card">
+                <div class="subject-symbol">BI</div>
+                <strong>Biology</strong>
+            </div>
+
+            <div class="subject-card">
+                <div class="subject-symbol">HI</div>
+                <strong>History</strong>
+            </div>
+
+            <div class="subject-card">
+                <div class="subject-symbol">CI</div>
+                <strong>Civics</strong>
+            </div>
+
+            <div class="subject-card">
+                <div class="subject-symbol">GE</div>
+                <strong>Geography</strong>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FEATURES -->
+<section class="section features-section" id="features">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">The Raptora Advantage</span>
+            <h2>A Learning Ecosystem That Supports You</h2>
+            <p>
+                More than just classes. Build consistency, strengthen
+                concepts and stay guided throughout your learning journey.
+            </p>
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">👨‍🏫</div>
+                <h3>Experienced Faculties</h3>
+                <p>
+                    Learn from experienced faculties who help students
+                    understand concepts and strengthen their fundamentals.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>One-to-One Teaching</h3>
+                <p>
+                    Personalised tuition with attention to individual
+                    learning needs and academic requirements.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📡</div>
+                <h3>Live Classes</h3>
+                <p>
+                    Attend teacher-led live classes and learn in a
+                    structured classroom environment.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📝</div>
+                <h3>Regular Tests</h3>
+                <p>
+                    Practise through regular tests and identify areas
+                    that need more attention.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <h3>Target Batches & Test Series</h3>
+                <p>
+                    Prepare with focused target batches and test series
+                    designed around academic preparation.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Mentorship</h3>
+                <p>
+                    Get academic guidance and support to stay focused
+                    on your learning goals.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- HOW IT WORKS -->
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">Getting Started</span>
+            <h2>Your Journey Starts Here</h2>
+            <p>
+                Getting started with Raptora is simple.
+            </p>
+        </div>
+
+        <div class="steps-grid">
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Explore Plans</h3>
+                <p>Choose the class, subject or learning programme you need.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Contact Raptora</h3>
+                <p>Share your requirements with our team.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>Confirm Enrolment</h3>
+                <p>Discuss fees, availability, schedule and enrolment details.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">04</div>
+                <h3>Start Learning</h3>
+                <p>Begin your learning journey with Raptora.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ADMISSION CTA -->
+<section class="section" id="contact">
+
+    <div class="container">
+
+        <div class="admission-banner">
+
+            <div>
+                <h2>Ready to Start Learning with Raptora?</h2>
+                <p>
+                    Admissions are open. Connect with our team to
+                    find the right learning plan for you.
+                </p>
+            </div>
+
+            <a href="https://wa.me/917483489519"
+               class="btn"
+               target="_blank"
+               rel="noopener">
+                Contact Us on WhatsApp →
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="section faq-section" id="faq">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">FAQs</span>
+            <h2>Frequently Asked Questions</h2>
+            <p>
+                Have questions? Here are some useful details
+                about Raptora's learning programmes.
+            </p>
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Which classes are covered by Raptora tuition?
+                    <span class="faq-plus">＋</span>
+                </button>
+                <div class="faq-answer">
+                    Raptora offers one-to-one tuition for students
+                    from Classes 6 to 12.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I choose only one subject?
+                    <span class="faq-plus">＋</span>
+                </button>
+                <div class="faq-answer">
+                    Yes. Tuition options can be selected subject-wise.
+                    Chapter-wise, hour-wise and combo options are also available.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is mentorship included in tuition?
+                    <span class="faq-plus">＋</span>
+                </button>
+                <div class="faq-answer">
+                    Yes. Mentorship is included with the one-to-one tuition
+                    plan at the same price.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What is included in the complete live classes package?
+                    <span class="faq-plus">＋</span>
+                </button>
+                <div class="faq-answer">
+                    The Classes 6–10 complete live classes package covers
+                    English, Physics, Chemistry, Mathematics, Biology,
+                    History, Civics and Geography.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How can I enrol?
+                    <span class="faq-plus">＋</span>
+                </button>
+                <div class="faq-answer">
+                    Contact Raptora through WhatsApp or email.
+                    Our team can guide you about the available plans,
+                    fees, schedule and enrolment process.
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="footer-logo">
+                    <img src="../frontend/register.png" alt="Raptora Logo">
+                </a>
+
+                <p>
+                    Raptora is an education platform bringing together
+                    tuition, live learning, coaching, mentorship and
+                    college counselling to support students in their
+                    academic journey.
+                </p>
+
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="#courses">Courses</a>
+                    <a href="#subjects">Subjects</a>
+                    <a href="#features">Why Raptora</a>
+                    <a href="#faq">FAQs</a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+
+                <div class="footer-links">
+                    <a href="tel:+917483489519">+91 74834 89519</a>
+                    <a href="mailto:raptora247@gmail.com">raptora247@gmail.com</a>
+                    <a href="https://raptora.in" target="_blank" rel="noopener">raptora.in</a>
+                    <a href="https://www.instagram.com/raptora247/"
+                       target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.youtube.com/@raptora247"
+                       target="_blank" rel="noopener">YouTube</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> Raptora. All Rights Reserved.</span>
+            <span>Find. Predict. Compare. Connect. Succeed.</span>
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/917483489519"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with Raptora on WhatsApp">
+    ☎
+</a>
+
+
+<script>
+/* ================================
+   MOBILE NAVIGATION
+================================ */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function () {
+    navLinks.classList.toggle("show");
+
+    menuBtn.textContent =
+        navLinks.classList.contains("show") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuBtn.textContent = "☰";
+    });
+});
+
+
+/* ================================
+   COURSE FILTER
+================================ */
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const courseCards = document.querySelectorAll(".course-card");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", function () {
+
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        this.classList.add("active");
+
+        const filter = this.dataset.filter;
+
+        courseCards.forEach(card => {
+
+            if (
+                filter === "all" ||
+                card.dataset.category === filter
+            ) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
+
+/* ================================
+   WHATSAPP ENQUIRY
+================================ */
+
+const phoneNumber = "917483489519";
+
+document.querySelectorAll(".enquiry-btn").forEach(button => {
+
+    button.addEventListener("click", function (event) {
+
+        event.preventDefault();
+
+        const selectedPlan = this.dataset.plan;
+
+        const message =
+            "Hello Raptora Team!%0A%0A" +
+            "I am interested in: " + encodeURIComponent(selectedPlan) +
+            "%0A%0APlease share the details regarding enrolment, " +
+            "schedule and availability.";
+
+        const whatsappURL =
+            "https://wa.me/" + phoneNumber + "?text=" + message;
+
+        window.open(whatsappURL, "_blank", "noopener");
+
+    });
+
+});
+
+
+/* ================================
+   FAQ ACCORDION
+================================ */
+
+document.querySelectorAll(".faq-question").forEach(question => {
+
+    question.addEventListener("click", function () {
+
+        const currentItem = this.parentElement;
+
+        document.querySelectorAll(".faq-item").forEach(item => {
+
+            if (item !== currentItem) {
+                item.classList.remove("open");
+            }
+
+        });
+
+        currentItem.classList.toggle("open");
+
+    });
+
+});
+
+
+/* ================================
+   FOOTER YEAR
+================================ */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
